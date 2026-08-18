@@ -1,0 +1,115 @@
+@import url('https://fonts.googleapis.com/css2?family=Space+Grotesk:wght@500;600;700&family=Inter:wght@400;500;600;700&family=IBM+Plex+Mono:wght@500&display=swap');
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Space Grotesk", "Inter", sans-serif;
+  --font-sans: "Inter", ui-sans-serif, system-ui, sans-serif;
+  --font-mono: "IBM Plex Mono", ui-monospace, monospace;
+
+  --color-ink-950: #0a1120;
+  --color-ink-900: #101a2e;
+  --color-ink-800: #17233d;
+  --color-ink-700: #22314f;
+  --color-ink-600: #34456a;
+  --color-ink-500: #4d5f87;
+  --color-ink-400: #7686a8;
+  --color-ink-300: #a3b0cb;
+  --color-ink-200: #cbd4e6;
+  --color-ink-100: #e6ebf5;
+  --color-ink-50: #f4f6fb;
+
+  --color-amber-650: #c8811f;
+  --color-amber-600: #d6912b;
+  --color-amber-500: #e8a33d;
+  --color-amber-400: #f0b658;
+  --color-amber-100: #fbead0;
+  --color-amber-50: #fdf5e8;
+
+  --color-teal-600: #1f8a76;
+  --color-teal-500: #2aa894;
+  --color-teal-100: #d9f2ec;
+  --color-teal-50: #eefaf7;
+
+  --color-rose-600: #c14545;
+  --color-rose-500: #d85c5c;
+  --color-rose-100: #fbe2e2;
+  --color-rose-50: #fdf0f0;
+}
+
+html {
+  font-family: var(--font-sans);
+}
+
+body {
+  background-color: var(--color-ink-50);
+  color: var(--color-ink-900);
+}
+
+::selection {
+  background-color: var(--color-amber-100);
+  color: var(--color-ink-900);
+}
+
+/* Stage-tracker pipeline — the signature motif reused for application
+   status (candidate view) and recruitment pipeline (HR view). */
+.stage-track {
+  display: flex;
+  align-items: center;
+}
+
+.stage-track .stage-line {
+  flex: 1;
+  height: 2px;
+  background-color: var(--color-ink-200);
+}
+
+.stage-track .stage-line.filled {
+  background-color: var(--color-teal-500);
+}
+
+.stage-dot {
+  width: 0.65rem;
+  height: 0.65rem;
+  border-radius: 9999px;
+  background-color: var(--color-ink-200);
+  flex-shrink: 0;
+}
+
+.stage-dot.filled {
+  background-color: var(--color-teal-500);
+}
+
+.stage-dot.current {
+  background-color: var(--color-amber-500);
+  box-shadow: 0 0 0 4px var(--color-amber-100);
+}
+
+.stage-dot.rejected {
+  background-color: var(--color-rose-500);
+}
+
+/* Focus visibility */
+:focus-visible {
+  outline: 2px solid var(--color-amber-500);
+  outline-offset: 2px;
+}
+
+/* Scrollbar - subtle */
+::-webkit-scrollbar {
+  width: 10px;
+  height: 10px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: var(--color-ink-200);
+  border-radius: 9999px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  * {
+    animation-duration: 0.01ms !important;
+    transition-duration: 0.01ms !important;
+  }
+}

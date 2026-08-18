@@ -1,0 +1,423 @@
+{
+  "users": [
+    {
+      "id": "u1",
+      "name": "Asha Rao",
+      "email": "candidate@demo.com",
+      "password": "password123",
+      "role": "candidate",
+      "headline": "Frontend Engineer",
+      "location": "Bengaluru, IN",
+      "phone": "+91 98765 43210",
+      "bio": "Frontend engineer with 4 years of experience building React applications. Passionate about accessible, performant UI.",
+      "skills": ["React", "TypeScript", "Tailwind CSS", "Redux", "Jest"],
+      "experienceYears": 4,
+      "resumeName": "asha_rao_resume.pdf"
+    },
+    {
+      "id": "u2",
+      "name": "Vikram Nair",
+      "email": "vikram@demo.com",
+      "password": "password123",
+      "role": "candidate",
+      "headline": "Backend Developer",
+      "location": "Hyderabad, IN",
+      "phone": "+91 91234 56789",
+      "bio": "Backend developer specializing in Node.js and distributed systems.",
+      "skills": ["Node.js", "PostgreSQL", "Docker", "AWS"],
+      "experienceYears": 6,
+      "resumeName": "vikram_nair_resume.pdf"
+    },
+    {
+      "id": "u3",
+      "name": "Priya Menon",
+      "email": "priya@demo.com",
+      "password": "password123",
+      "role": "candidate",
+      "headline": "Product Designer",
+      "location": "Pune, IN",
+      "phone": "+91 90000 11122",
+      "bio": "Product designer who loves turning complex workflows into simple, delightful experiences.",
+      "skills": ["Figma", "User Research", "Prototyping", "Design Systems"],
+      "experienceYears": 3,
+      "resumeName": "priya_menon_resume.pdf"
+    },
+    {
+      "id": "h1",
+      "name": "Rohan Kapoor",
+      "email": "hr@demo.com",
+      "password": "password123",
+      "role": "hr",
+      "company": "Nimbus Technologies",
+      "companyTitle": "Senior Talent Acquisition Partner"
+    },
+    {
+      "id": "h2",
+      "name": "Sara Fernandes",
+      "email": "sara@demo.com",
+      "password": "password123",
+      "role": "hr",
+      "company": "Orbit Labs",
+      "companyTitle": "HR Manager"
+    }
+  ],
+  "jobs": [
+    {
+      "id": "j1",
+      "title": "Senior Frontend Engineer",
+      "company": "Nimbus Technologies",
+      "location": "Bengaluru, IN",
+      "jobType": "Full-time",
+      "salaryMin": 1800000,
+      "salaryMax": 2600000,
+      "description": "We're looking for a Senior Frontend Engineer to lead the development of our customer-facing dashboard, working closely with design and product.",
+      "responsibilities": [
+        "Own the architecture of our React + TypeScript frontend",
+        "Mentor mid-level engineers and run code reviews",
+        "Collaborate with design on component systems",
+        "Improve performance and accessibility across the app"
+      ],
+      "requirements": [
+        "5+ years of experience with React",
+        "Strong TypeScript skills",
+        "Experience with state management at scale",
+        "Familiarity with testing frameworks like Jest or Vitest"
+      ],
+      "skills": ["React", "TypeScript", "Tailwind CSS", "Testing"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-07-20T09:00:00.000Z"
+    },
+    {
+      "id": "j2",
+      "title": "Backend Engineer - Node.js",
+      "company": "Nimbus Technologies",
+      "location": "Remote",
+      "jobType": "Remote",
+      "salaryMin": 1500000,
+      "salaryMax": 2200000,
+      "description": "Join our platform team to build reliable, scalable APIs powering millions of requests per day.",
+      "responsibilities": [
+        "Design and build REST and GraphQL APIs",
+        "Own service reliability and on-call rotations",
+        "Work with data engineering on pipeline integrations"
+      ],
+      "requirements": [
+        "3+ years with Node.js in production",
+        "Experience with PostgreSQL or similar",
+        "Understanding of distributed systems fundamentals"
+      ],
+      "skills": ["Node.js", "PostgreSQL", "Docker", "AWS"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-07-18T09:00:00.000Z"
+    },
+    {
+      "id": "j3",
+      "title": "Product Designer",
+      "company": "Orbit Labs",
+      "location": "Pune, IN",
+      "jobType": "Full-time",
+      "salaryMin": 1200000,
+      "salaryMax": 1800000,
+      "description": "We're hiring a Product Designer to shape end-to-end experiences for our B2B analytics platform.",
+      "responsibilities": [
+        "Lead design for key product areas end to end",
+        "Run user research and usability testing",
+        "Maintain and evolve our design system"
+      ],
+      "requirements": [
+        "3+ years of product design experience",
+        "Strong portfolio showing end-to-end process",
+        "Experience with Figma and design systems"
+      ],
+      "skills": ["Figma", "User Research", "Design Systems"],
+      "status": "open",
+      "postedBy": "h2",
+      "createdAt": "2026-08-01T09:00:00.000Z"
+    },
+    {
+      "id": "j4",
+      "title": "DevOps Engineer",
+      "company": "Orbit Labs",
+      "location": "Hyderabad, IN",
+      "jobType": "Contract",
+      "salaryMin": 1600000,
+      "salaryMax": 2100000,
+      "description": "Help us build and maintain CI/CD pipelines and cloud infrastructure across multiple environments.",
+      "responsibilities": [
+        "Maintain Kubernetes clusters across staging and production",
+        "Build CI/CD pipelines for multiple services",
+        "Improve observability and incident response"
+      ],
+      "requirements": [
+        "Experience with Kubernetes and Terraform",
+        "Familiarity with AWS or GCP",
+        "Scripting skills in Python or Bash"
+      ],
+      "skills": ["Kubernetes", "Terraform", "AWS", "CI/CD"],
+      "status": "open",
+      "postedBy": "h2",
+      "createdAt": "2026-07-25T09:00:00.000Z"
+    },
+    {
+      "id": "j5",
+      "title": "Junior Frontend Developer",
+      "company": "Nimbus Technologies",
+      "location": "Bengaluru, IN",
+      "jobType": "Internship",
+      "salaryMin": 400000,
+      "salaryMax": 600000,
+      "description": "A 6-month internship for early-career developers to learn modern frontend engineering practices.",
+      "responsibilities": [
+        "Build UI components under senior engineer guidance",
+        "Fix bugs and write tests",
+        "Participate in code reviews and team rituals"
+      ],
+      "requirements": [
+        "Basic knowledge of JavaScript and React",
+        "Eagerness to learn and take feedback",
+        "Available full-time for 6 months"
+      ],
+      "skills": ["JavaScript", "React", "HTML", "CSS"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-08-05T09:00:00.000Z"
+    },
+    {
+      "id": "j6",
+      "title": "Data Analyst",
+      "company": "Orbit Labs",
+      "location": "Remote",
+      "jobType": "Part-time",
+      "salaryMin": 700000,
+      "salaryMax": 1000000,
+      "description": "Support our growth team with dashboards, reporting, and ad-hoc analysis, 20 hours a week.",
+      "responsibilities": [
+        "Build and maintain reporting dashboards",
+        "Partner with growth team on experiment analysis",
+        "Maintain data quality across key metrics"
+      ],
+      "requirements": [
+        "Strong SQL skills",
+        "Experience with BI tools like Looker or Metabase",
+        "Comfortable working independently"
+      ],
+      "skills": ["SQL", "Looker", "Python"],
+      "status": "closed",
+      "postedBy": "h2",
+      "createdAt": "2026-06-15T09:00:00.000Z"
+    },
+    {
+      "id": "j7",
+      "title": "Engineering Manager",
+      "company": "Nimbus Technologies",
+      "location": "Bengaluru, IN",
+      "jobType": "Full-time",
+      "salaryMin": 3000000,
+      "salaryMax": 4200000,
+      "description": "Lead a team of 6-8 engineers building our core platform, balancing hands-on technical leadership with people management.",
+      "responsibilities": [
+        "Manage and grow a team of frontend and backend engineers",
+        "Partner with product on roadmap planning",
+        "Maintain technical quality bar across the team"
+      ],
+      "requirements": [
+        "2+ years in an engineering management role",
+        "Track record of shipping complex products",
+        "Strong communication and mentorship skills"
+      ],
+      "skills": ["Leadership", "React", "Node.js", "System Design"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-08-08T09:00:00.000Z"
+    },
+    {
+      "id": "j8",
+      "title": "QA Automation Engineer",
+      "company": "Orbit Labs",
+      "location": "Chennai, IN",
+      "jobType": "Full-time",
+      "salaryMin": 1100000,
+      "salaryMax": 1600000,
+      "description": "Own our automated testing strategy across web and API layers as we scale our engineering team.",
+      "responsibilities": [
+        "Build and maintain E2E test suites",
+        "Integrate automated tests into CI pipelines",
+        "Partner with engineers to improve testability"
+      ],
+      "requirements": [
+        "Experience with Playwright or Cypress",
+        "Familiarity with API testing tools",
+        "Understanding of CI/CD workflows"
+      ],
+      "skills": ["Playwright", "Cypress", "CI/CD", "JavaScript"],
+      "status": "open",
+      "postedBy": "h2",
+      "createdAt": "2026-07-30T09:00:00.000Z"
+    },
+    {
+      "id": "j9",
+      "title": "Mobile Engineer (React Native)",
+      "company": "Nimbus Technologies",
+      "location": "Remote",
+      "jobType": "Full-time",
+      "salaryMin": 1700000,
+      "salaryMax": 2400000,
+      "description": "Build and ship features across our iOS and Android apps used by over a million users.",
+      "responsibilities": [
+        "Develop features in React Native across iOS and Android",
+        "Work with native modules where needed",
+        "Own app performance and release quality"
+      ],
+      "requirements": [
+        "3+ years with React Native in production",
+        "Experience with app store release processes",
+        "Solid understanding of mobile performance"
+      ],
+      "skills": ["React Native", "TypeScript", "iOS", "Android"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-08-10T09:00:00.000Z"
+    },
+    {
+      "id": "j10",
+      "title": "Customer Support Specialist",
+      "company": "Orbit Labs",
+      "location": "Pune, IN",
+      "jobType": "Full-time",
+      "salaryMin": 500000,
+      "salaryMax": 750000,
+      "description": "Be the first point of contact for our customers, helping them get the most out of our product.",
+      "responsibilities": [
+        "Respond to customer queries across email and chat",
+        "Track and escalate recurring issues to product",
+        "Maintain our help center documentation"
+      ],
+      "requirements": [
+        "1+ years in a customer-facing role",
+        "Excellent written communication",
+        "Comfortable with support tooling like Zendesk"
+      ],
+      "skills": ["Communication", "Zendesk", "Problem Solving"],
+      "status": "open",
+      "postedBy": "h2",
+      "createdAt": "2026-08-02T09:00:00.000Z"
+    },
+    {
+      "id": "j11",
+      "title": "Machine Learning Engineer",
+      "company": "Nimbus Technologies",
+      "location": "Hyderabad, IN",
+      "jobType": "Full-time",
+      "salaryMin": 2200000,
+      "salaryMax": 3200000,
+      "description": "Build and deploy ML models that power recommendations across our product surfaces.",
+      "responsibilities": [
+        "Design and train models for recommendation systems",
+        "Build data pipelines for model training",
+        "Deploy and monitor models in production"
+      ],
+      "requirements": [
+        "3+ years of applied ML experience",
+        "Strong Python skills",
+        "Experience with model deployment at scale"
+      ],
+      "skills": ["Python", "Machine Learning", "TensorFlow", "SQL"],
+      "status": "open",
+      "postedBy": "h1",
+      "createdAt": "2026-08-11T09:00:00.000Z"
+    },
+    {
+      "id": "j12",
+      "title": "Technical Recruiter",
+      "company": "Orbit Labs",
+      "location": "Bengaluru, IN",
+      "jobType": "Contract",
+      "salaryMin": 900000,
+      "salaryMax": 1300000,
+      "description": "Partner with hiring managers to source and close top engineering talent over a 6-month contract.",
+      "responsibilities": [
+        "Source candidates for engineering roles",
+        "Run screening calls and coordinate interviews",
+        "Partner with hiring managers on role scoping"
+      ],
+      "requirements": [
+        "2+ years of technical recruiting experience",
+        "Experience with an ATS",
+        "Strong stakeholder management skills"
+      ],
+      "skills": ["Sourcing", "ATS", "Interviewing"],
+      "status": "open",
+      "postedBy": "h2",
+      "createdAt": "2026-08-06T09:00:00.000Z"
+    }
+  ],
+  "applications": [
+    {
+      "id": "a1",
+      "jobId": "j1",
+      "candidateId": "u1",
+      "stage": "Interview",
+      "coverNote": "I've led frontend architecture for two products at my current company and would love to bring that experience to Nimbus.",
+      "appliedAt": "2026-08-01T10:00:00.000Z",
+      "updatedAt": "2026-08-09T14:00:00.000Z"
+    },
+    {
+      "id": "a2",
+      "jobId": "j5",
+      "candidateId": "u1",
+      "stage": "Applied",
+      "coverNote": "Excited about the chance to mentor and grow as part of this internship program.",
+      "appliedAt": "2026-08-06T10:00:00.000Z",
+      "updatedAt": "2026-08-06T10:00:00.000Z"
+    },
+    {
+      "id": "a3",
+      "jobId": "j2",
+      "candidateId": "u2",
+      "stage": "Under Review",
+      "coverNote": "6 years building Node.js services at scale, including a recent migration to a distributed architecture.",
+      "appliedAt": "2026-07-22T10:00:00.000Z",
+      "updatedAt": "2026-07-25T10:00:00.000Z"
+    },
+    {
+      "id": "a4",
+      "jobId": "j4",
+      "candidateId": "u2",
+      "stage": "Rejected",
+      "coverNote": "Applying my Kubernetes and Terraform background to help scale your infrastructure.",
+      "appliedAt": "2026-07-27T10:00:00.000Z",
+      "updatedAt": "2026-08-02T10:00:00.000Z"
+    },
+    {
+      "id": "a5",
+      "jobId": "j3",
+      "candidateId": "u3",
+      "stage": "Offer",
+      "coverNote": "My portfolio includes two end-to-end B2B analytics redesigns that map closely to this role.",
+      "appliedAt": "2026-08-02T10:00:00.000Z",
+      "updatedAt": "2026-08-12T10:00:00.000Z"
+    }
+  ],
+  "savedJobs": [
+    {
+      "id": "s1",
+      "jobId": "j7",
+      "candidateId": "u1",
+      "savedAt": "2026-08-09T10:00:00.000Z"
+    },
+    {
+      "id": "s2",
+      "jobId": "j9",
+      "candidateId": "u1",
+      "savedAt": "2026-08-11T10:00:00.000Z"
+    },
+    {
+      "id": "s3",
+      "jobId": "j8",
+      "candidateId": "u2",
+      "savedAt": "2026-08-01T10:00:00.000Z"
+    }
+  ]
+}
